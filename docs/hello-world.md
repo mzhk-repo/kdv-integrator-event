@@ -1,4 +1,7 @@
 Працюємо в репо: /opt/kdv-integrator/kdv-integrator-event
+Ця ітерація відбувається в режимі Readonly
+
+Гіт проекту: https://github.com/mzhk-repo/kdv-integrator-event
 
 Прочитай вказані файли і пов'язані з цим інші файли:
 
